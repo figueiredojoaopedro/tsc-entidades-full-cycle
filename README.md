@@ -1,0 +1,1 @@
+# tsc-entidades-full-cycle
